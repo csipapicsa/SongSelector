@@ -1,0 +1,30 @@
+# Dependabot: security updates only.
+#
+# A security update is a PR that Dependabot opens when GitHub publishes an advisory for a version we pin. It is
+# triggered by the advisory, not by the schedule below, and runs only while "Dependabot security updates" is on in
+# the repository settings (Settings > Advanced Security).
+# open-pull-requests-limit: 0 switches off *version* updates (a PR for every new release): the pins in
+# requirements*.txt are the versions a release was verified with, and they move on purpose, not weekly.
+# The schedule is still required by the file format; with the limit at 0 it opens nothing.
+#
+# Each PR runs the normal CI (lint, pip-audit, tests on Windows and Linux) and is merged by hand.
+# The weekly scheduled CI run (ci.yml) stays: pip-audit uses the PyPI/OSV database, Dependabot GitHub's advisory
+# database, and they do not always list the same advisories at the same time.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: "/"           # requirements.txt, requirements-dev.txt, -docs, -gpu
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      # Several advisories at once: one PR, one CI run, instead of one per package.
+      python-security:
+        applies-to: security-updates
+        patterns: ["*"]
+
+  - package-ecosystem: github-actions
+    directory: "/"           # .github/workflows/
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
