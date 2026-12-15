@@ -7,6 +7,7 @@ checked or repeated later. Decisions made from them go into `docs/ARCHITECTURE.m
 | Note | What it holds |
 |---|---|
 | [audio_embeddings.md](audio_embeddings.md) | Why PANNs CNN14, how embeddings are computed and stored, speed measurements, similarity and map layout (2026-10) |
+| [group_stability.md](group_stability.md) | Are the map's groups real? Regrouping 100 random subsets against a control without groups: 6-7 groups hold, drum & bass most of all; notebook [research/experiments/grouping/stability.ipynb](../../research/experiments/grouping/stability.ipynb) (2026-12) |
 | [rating_color_prediction.md](rating_color_prediction.md) | Can the sound predict a track's rating or colour? Findings so far, literature (2026-11) |
 | [rating_color_plan.md](rating_color_plan.md) | The research plan for that question: validation rules, steps, stop rules |
 | [model_candidates.md](model_candidates.md) | Other embedding models: licence, size, input, cost to integrate |

@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-15",
+  "run_on": "2026-12-15",
+  "model": "mtg-allmusiccaps-all-layers",
+  "tracks": 3380,
+  "tracks_without_copies": 3016,
+  "method": "app communities: Louvain on the 10-neighbour graph",
+  "subsets": 100,
+  "subset_share": 0.8,
+  "controls": 3,
+  "control_subsets": 20,
+  "seeds": 20,
+  "ari_with_vs_without_copies": 0.554,
+  "sweep": [
+    {
+      "resolution": 0.2,
+      "groups": 3.1,
+      "seed only": 0.786,
+      "subsets": 0.717,
+      "control": 0.577,
+      "control min": 0.556,
+      "control max": 0.609,
+      "control groups": 2.0,
+      "subsets - control": 0.14
+    },
+    {
+      "resolution": 0.3,
+      "groups": 4.65,
+      "seed only": 0.763,
+      "subsets": 0.735,
+      "control": 0.49,
+      "control min": 0.446,
+      "control max": 0.521,
+      "control groups": 2.8,
+      "subsets - control": 0.245
+    },
+    {
+      "resolution": 0.5,
+      "groups": 6.46,
+      "seed only": 0.806,
+      "subsets": 0.756,
+      "control": 0.466,
+      "control min": 0.443,
+      "control max": 0.482,
+      "control groups": 4.017,
+      "subsets - control": 0.29
+    },
+    {
+      "resolution": 0.7,
+      "groups": 9.53,
+      "seed only": 0.638,
+      "subsets": 0.598,
+      "control": 0.456,
+      "control min": 0.447,
+      "control max": 0.468,
+      "control groups": 5.517,
+      "subsets - control": 0.142
+    },
+    {
+      "resolution": 1.0,
+      "groups": 13.57,
+      "seed only": 0.612,
+      "subsets": 0.54,
+      "control": 0.415,
+      "control min": 0.393,
+      "control max": 0.448,
+      "control groups": 8.417,
+      "subsets - control": 0.126
+    },
+    {
+      "resolution": 1.5,
+      "groups": 18.28,
+      "seed only": 0.67,
+      "subsets": 0.567,
+      "control": 0.356,
+      "control min": 0.339,
+      "control max": 0.391,
+      "control groups": 14.183,
+      "subsets - control": 0.211
+    },
+    {
+      "resolution": 2.0,
+      "groups": 22.06,
+      "seed only": 0.667,
+      "subsets": 0.563,
+      "control": 0.331,
+      "control min": 0.321,
+      "control max": 0.343,
+      "control groups": 20.15,
+      "subsets - control": 0.232
+    },
+    {
+      "resolution": 3.0,
+      "groups": 31.71,
+      "seed only": 0.614,
+      "subsets": 0.512,
+      "control": 0.318,
+      "control min": 0.312,
+      "control max": 0.323,
+      "control groups": 30.817,
+      "subsets - control": 0.194
+    }
+  ],
+  "detail_resolution": 0.7,
+  "groups": [
+    {
+      "tracks": 269,
+      "stability": 0.763,
+      "low (10 %)": 0.644,
+      "high (90 %)": 0.914
+    },
+    {
+      "tracks": 769,
+      "stability": 0.73,
+      "low (10 %)": 0.528,
+      "high (90 %)": 0.842
+    },
+    {
+      "tracks": 433,
+      "stability": 0.708,
+      "low (10 %)": 0.506,
+      "high (90 %)": 0.827
+    },
+    {
+      "tracks": 249,
+      "stability": 0.622,
+      "low (10 %)": 0.519,
+      "high (90 %)": 0.723
+    },
+    {
+      "tracks": 124,
+      "stability": 0.594,
+      "low (10 %)": 0.395,
+      "high (90 %)": 0.887
+    },
+    {
+      "tracks": 304,
+      "stability": 0.593,
+      "low (10 %)": 0.363,
+      "high (90 %)": 0.731
+    },
+    {
+      "tracks": 70,
+      "stability": 0.536,
+      "low (10 %)": 0.303,
+      "high (90 %)": 0.761
+    },
+    {
+      "tracks": 422,
+      "stability": 0.536,
+      "low (10 %)": 0.392,
+      "high (90 %)": 0.776
+    },
+    {
+      "tracks": 106,
+      "stability": 0.343,
+      "low (10 %)": 0.159,
+      "high (90 %)": 0.66
+    },
+    {
+      "tracks": 204,
+      "stability": 0.342,
+      "low (10 %)": 0.23,
+      "high (90 %)": 0.489
+    },
+    {
+      "tracks": 66,
+      "stability": 0.215,
+      "low (10 %)": 0.078,
+      "high (90 %)": 0.43
+    }
+  ],
+  "control_group_jaccard": 0.465,
+  "share_of_tracks_below_0.75": 0.333,
+  "style_match_by_track_stability": {
+    "below 0.5": {
+      "tracks": 374,
+      "share": 0.652
+    },
+    "0.5-0.75": {
+      "tracks": 260,
+      "share": 0.9
+    },
+    "0.75-0.9": {
+      "tracks": 342,
+      "share": 0.874
+    },
+    "above 0.9": {
+      "tracks": 887,
+      "share": 0.893
+    }
+  },
+  "without_drum_and_bass": {
+    "tracks": 2279,
+    "subsets": 50,
+    "sweep": [
+      {
+        "resolution": 0.3,
+        "groups": 4.28,
+        "subsets": 0.628,
+        "control groups": 2.0,
+        "control": 0.688,
+        "subsets - control": -0.06
+      },
+      {
+        "resolution": 0.5,
+        "groups": 7.12,
+        "subsets": 0.587,
+        "control groups": 3.583,
+        "control": 0.494,
+        "subsets - control": 0.094
+      },
+      {
+        "resolution": 0.7,
+        "groups": 9.72,
+        "subsets": 0.529,
+        "control groups": 5.733,
+        "control": 0.402,
+        "subsets - control": 0.127
+      },
+      {
+        "resolution": 1.0,
+        "groups": 13.1,
+        "subsets": 0.518,
+        "control groups": 9.083,
+        "control": 0.333,
+        "subsets - control": 0.184
+      }
+    ]
+  },
+  "methods": {
+    "subsets": 30,
+    "library": [
+      {
+        "method": "as now",
+        "resolution": 0.5,
+        "groups": 6.333,
+        "stability": 0.758,
+        "error": 0.011,
+        "genre agreement": 0.512
+      },
+      {
+        "method": "best of 10",
+        "resolution": 0.5,
+        "groups": 6.567,
+        "stability": 0.795,
+        "error": 0.006,
+        "genre agreement": 0.513
+      },
+      {
+        "method": "30 neighbours",
+        "resolution": 0.5,
+        "groups": 5.033,
+        "stability": 0.789,
+        "error": 0.012,
+        "genre agreement": 0.538
+      },
+      {
+        "method": "both",
+        "resolution": 0.5,
+        "groups": 5.0,
+        "stability": 0.812,
+        "error": 0.008,
+        "genre agreement": 0.536
+      },
+      {
+        "method": "k-means",
+        "resolution": 0.5,
+        "groups": 6.333,
+        "stability": 0.713,
+        "error": 0.016,
+        "genre agreement": 0.497
+      },
+      {
+        "method": "as now",
+        "resolution": 0.7,
+        "groups": 9.467,
+        "stability": 0.599,
+        "error": 0.011,
+        "genre agreement": 0.456
+      },
+      {
+        "method": "best of 10",
+        "resolution": 0.7,
+        "groups": 9.4,
+        "stability": 0.625,
+        "error": 0.016,
+        "genre agreement": 0.458
+      },
+      {
+        "method": "30 neighbours",
+        "resolution": 0.7,
+        "groups": 6.4,
+        "stability": 0.794,
+        "error": 0.011,
+        "genre agreement": 0.52
+      },
+      {
+        "method": "both",
+        "resolution": 0.7,
+        "groups": 6.433,
+        "stability": 0.851,
+        "error": 0.01,
+        "genre agreement": 0.52
+      },
+      {
+        "method": "k-means",
+        "resolution": 0.7,
+        "groups": 9.467,
+        "stability": 0.608,
+        "error": 0.015,
+        "genre agreement": 0.451
+      },
+      {
+        "method": "as now",
+        "resolution": 1.0,
+        "groups": 13.633,
+        "stability": 0.54,
+        "error": 0.008,
+        "genre agreement": 0.41
+      },
+      {
+        "method": "best of 10",
+        "resolution": 1.0,
+        "groups": 13.633,
+        "stability": 0.574,
+        "error": 0.006,
+        "genre agreement": 0.411
+      },
+      {
+        "method": "30 neighbours",
+        "resolution": 1.0,
+        "groups": 9.033,
+        "stability": 0.625,
+        "error": 0.013,
+        "genre agreement": 0.459
+      },
+      {
+        "method": "both",
+        "resolution": 1.0,
+        "groups": 8.933,
+        "stability": 0.662,
+        "error": 0.012,
+        "genre agreement": 0.461
+      },
+      {
+        "method": "k-means",
+        "resolution": 1.0,
+        "groups": 13.633,
+        "stability": 0.538,
+        "error": 0.01,
+        "genre agreement": 0.414
+      },
+      {
+        "method": "as now",
+        "resolution": 1.5,
+        "groups": 18.0,
+        "stability": 0.568,
+        "error": 0.007,
+        "genre agreement": 0.385
+      },
+      {
+        "method": "best of 10",
+        "resolution": 1.5,
+        "groups": 17.8,
+        "stability": 0.605,
+        "error": 0.007,
+        "genre agreement": 0.389
+      },
+      {
+        "method": "30 neighbours",
+        "resolution": 1.5,
+        "groups": 12.9,
+        "stability": 0.593,
+        "error": 0.007,
+        "genre agreement": 0.411
+      },
+      {
+        "method": "both",
+        "resolution": 1.5,
+        "groups": 12.733,
+        "stability": 0.631,
+        "error": 0.009,
+        "genre agreement": 0.411
+      },
+      {
+        "method": "k-means",
+        "resolution": 1.5,
+        "groups": 18.0,
+        "stability": 0.536,
+        "error": 0.011,
+        "genre agreement": 0.388
+      }
+    ],
+    "control": [
+      {
+        "method": "as now",
+        "resolution": 0.5,
+        "groups": 3.8,
+        "stability": 0.482,
+        "error": 0.012
+      },
+      {
+        "method": "best of 10",
+        "resolution": 0.5,
+        "groups": 4.0,
+        "stability": 0.526,
+        "error": 0.019
+      },
+      {
+        "method": "30 neighbours",
+        "resolution": 0.5,
+        "groups": 3.2,
+        "stability": 0.514,
+        "error": 0.022
+      },
+      {
+        "method": "both",
+        "resolution": 0.5,
+        "groups": 3.1,
+        "stability": 0.669,
+        "error": 0.025
+      },
+      {
+        "method": "k-means",
+        "resolution": 0.5,
+        "groups": 3.8,
+        "stability": 0.601,
+        "error": 0.025
+      },
+      {
+        "method": "as now",
+        "resolution": 0.7,
+        "groups": 5.0,
+        "stability": 0.447,
+        "error": 0.016
+      },
+      {
+        "method": "best of 10",
+        "resolution": 0.7,
+        "groups": 5.05,
+        "stability": 0.47,
+        "error": 0.011
+      },
+      {
+        "method": "30 neighbours",
+        "resolution": 0.7,
+        "groups": 4.4,
+        "stability": 0.495,
+        "error": 0.011
+      },
+      {
+        "method": "both",
+        "resolution": 0.7,
+        "groups": 4.5,
+        "stability": 0.513,
+        "error": 0.01
+      },
+      {
+        "method": "k-means",
+        "resolution": 0.7,
+        "groups": 5.0,
+        "stability": 0.571,
+        "error": 0.02
+      }
+    ]
+  }
+}

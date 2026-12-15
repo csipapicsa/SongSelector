@@ -161,6 +161,9 @@ One PR per block below, in this order; each with tests (a failing test first for
       Possibly first: check whether the blob comes from the vectors themselves (PCA whitening,
       dropping the first few dominant components) rather than from t-SNE; measure with the
       genre/colour labels as in `docs/research/audio_embeddings.md`.
+- [ ] Map groups: steadier neighbour communities (`docs/research/group_stability.md`, 2026-12-15). To decide: default
+      resolution 0.5 instead of 1.0; 30 neighbours + best of 10 Louvain runs (agreement 0.76 -> 0.85 at 6 groups, about
+      5 s more); show tracks that sit between two groups.
 - [ ] Map: faster layout for very large libraries (Barnes-Hut t-SNE, or arrange a sample + place_new).
 - [x] Map: other projections besides t-SNE, **UMAP** or **PCA** (asked 2026-11-24; done the same day, *Layout* box, numpy UMAP matching umap-learn's neighbour scores). PCA is instant and keeps
       global distances (where blobs sit relative to each other), which t-SNE does not; UMAP keeps more global structure
