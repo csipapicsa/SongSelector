@@ -11,6 +11,7 @@ app is rewritten in `src/` with tests.
 |---|---|
 | [experiments/clap/](experiments/clap/) | CLAP for free-text search: CPU benchmark, embedding extraction, AllMusicCaps ONNX export, notebooks |
 | [experiments/distill/](experiments/distill/README.md) | A small student network in AllMusicCaps' audio space for CPU-only machines (own README) |
+| [experiments/grouping/](experiments/grouping/) | Are the map's groups real? Stability of the neighbour communities on random subsets of the library |
 | [experiments/quantization/](experiments/quantization/) | int8 models: speed and quality against fp32 |
 | [experiments/rating_color/](experiments/rating_color/) | Can the sound predict a DJ's ratings and colours? |
 | [data/](data/) | Small inputs made by hand, committed: the [prompt set](data/allmusiccaps_prompts.md) for free-text search, the rating [sheets](data/sheets/README.md) |
